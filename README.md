@@ -8,16 +8,31 @@ This repository contains my university lab work, Java programs, and practice tas
 
 ## Topics Covered
 
-- Classes and Objects
-- Constructors
-- Encapsulation
-- Private and Public Members
-- Static Variables and Methods
-- Method Overloading
-- Constructors Overloading
-- Passing Values to Methods
-- Student and Product Classes
-- Date Class and Validation
+Classes and Objects
+
+Constructors and Constructor Overloading
+
+Encapsulation
+
+Static and Non-Static Members
+
+Method Overloading
+
+Object References
+
+Passing Objects to Methods
+
+Arrays of Objects
+
+Inheritance
+
+Association, Aggregation and Composition
+
+File Handling and Exception Handling
+
+JavaFX GUI Practice
+
+
 
 ## Files and Practice
 
